@@ -54,9 +54,12 @@
                 <tbody>
                 <tr th:each="empleado : ${empleados}">
                     <td>
-                        <input type="checkbox" class="form-check-input" name="ids"
-                               th:value="${empleado.id}" form="form-eliminar"
-                               th:attr="aria-label=|Seleccionar empleado ${empleado.nombre}|">
+                        <input class="form-check-input" type="checkbox" name="ids"
+                               th:id="|empleado-${empleado.id}|"
+                               th:value="${empleado.id}" form="form-eliminar">
+                        <label class="visually-hidden"
+                               th:for="|empleado-${empleado.id}|"
+                               th:text="|Seleccionar empleado ${empleado.nombre}|"></label>
                     </td>
                     <td th:text="${empleado.id}"></td>
                     <td th:text="${empleado.nombre}"></td>

@@ -27,7 +27,7 @@
                           th:action="${empleado.id == null} ? @{/empleados} : @{/empleados/{id}(id=${empleado.id})}">
                         <div class="mb-3">
                             <label for="nombre" class="form-label">Nombre</label>
-                            <input type="text" th:field="*{nombre}" maxlength="100"
+                            <input id="nombre" type="text" th:field="*{nombre}" maxlength="100"
                                    class="form-control" th:errorclass="is-invalid">
                             <div class="invalid-feedback" th:if="${#fields.hasErrors('nombre')}"
                                  th:errors="*{nombre}"></div>
@@ -36,7 +36,7 @@
                             <label for="salario" class="form-label">Salario</label>
                             <div class="input-group has-validation">
                                 <span class="input-group-text">$</span>
-                                <input type="number" th:field="*{salario}" step="0.01" min="0"
+                                <input id="salario" type="number" th:field="*{salario}" step="0.01" min="0"
                                        class="form-control" th:errorclass="is-invalid">
                                 <div class="invalid-feedback" th:if="${#fields.hasErrors('salario')}"
                                      th:errors="*{salario}"></div>

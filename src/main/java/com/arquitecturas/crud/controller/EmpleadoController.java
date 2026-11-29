@@ -4,6 +4,7 @@ import com.arquitecturas.crud.model.Empleado;
 import com.arquitecturas.crud.service.EmpleadoNoEncontradoException;
 import com.arquitecturas.crud.service.EmpleadoService;
 import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 import jakarta.validation.Valid;
 import org.springframework.beans.propertyeditors.StringTrimmerEditor;
 import org.springframework.stereotype.Controller;
@@ -72,11 +73,13 @@ public class EmpleadoController {
     /**
      * Muestra el listado de empleados; es la página inicial de la aplicación.
      *
-     * @param model modelo de la vista; recibe {@code empleados}
+     * @param model    modelo de la vista; recibe {@code empleados}
+     * @param response respuesta HTTP, usada para evitar mostrar un listado en caché
      * @return vista del listado
      */
     @GetMapping("/")
-    public String listar(Model model) {
+    public String listar(Model model, HttpServletResponse response) {
+        response.setHeader("Cache-Control", "no-store");
         model.addAttribute("empleados", service.listar());
         return VISTA_LISTADO;
     }

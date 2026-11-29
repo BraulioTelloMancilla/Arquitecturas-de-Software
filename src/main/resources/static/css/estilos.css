@@ -1,0 +1,94 @@
+body {
+    background-color: #f5f7fa;
+    color: #343a40;
+}
+
+.app-header {
+    background-color: #435d7d;
+    border-radius: 0.35rem;
+    color: #fff;
+    padding: 1.15rem 1.35rem;
+}
+
+.app-header-actions form {
+    margin: 0;
+}
+
+.table-card,
+.form-card {
+    background-color: #fff;
+    border: 0;
+    border-radius: 0.35rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-card {
+    overflow: hidden;
+}
+
+.table {
+    min-width: 600px;
+}
+
+.table thead th {
+    color: #343a40;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 1rem 0.85rem;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 0.8rem 0.85rem;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    --bs-table-bg-type: #f8f9fa;
+}
+
+.table-hover > tbody > tr:hover > * {
+    --bs-table-bg-state: #eef2f6;
+}
+
+.action-edit {
+    color: #ffc107;
+}
+
+.action-edit:hover,
+.action-edit:focus {
+    color: #d39e00;
+}
+
+.action-delete {
+    color: #dc3545;
+}
+
+.action-delete:hover,
+.action-delete:focus {
+    color: #b02a37;
+}
+
+.action-edit,
+.action-delete {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.form-card .card-body {
+    padding: 1.5rem;
+}
+
+@media (max-width: 575.98px) {
+    .app-header {
+        align-items: flex-start !important;
+        padding: 1rem;
+    }
+
+    .app-header-actions {
+        width: 100%;
+    }
+
+    .app-header-actions .btn {
+        white-space: normal;
+    }
+}

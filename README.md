@@ -11,7 +11,7 @@
 
 - **Braulio Tello Mancilla**
 
-<img width="231" height="216" alt="Foto de Braulio Tello Mancilla" src="https://github.com/user-attachments/assets/6aa365b5-d562-4076-b636-36a54d214c54" />
+<img width="231" height="216" alt="Foto de Braulio Tello Mancilla" src="https://github.com/user-attachments/assets/6aa365b5-d562-4076-b636-36a54d214c54" /> 
 
 ## Funcionalidades
 
@@ -219,12 +219,11 @@ Las capturas finales se toman con los estilos de la interfaz ya aplicados y los 
 
 | Archivo | Contenido |
 |---|---|
-| `docs/capturas/listado.png` | Página inicial con los seis empleados |
-| `docs/capturas/seleccion.png` | Algunas casillas seleccionadas |
-| `docs/capturas/nuevo.png` | Formulario de alta vacío |
-| `docs/capturas/validacion.png` | Formulario con errores de nombre vacío y salario negativo |
-| `docs/capturas/editar.png` | Formulario de edición con datos |
-| `docs/capturas/modal.png` | Modal de confirmación abierto |
-| `docs/capturas/mensaje.png` | Listado con una alerta de éxito |
+| ![listado](docs/listado.png) | Página inicial con los seis empleados |
+| ![seleccion](docs/seleccion.png)| Algunas casillas seleccionadas |
+| ![nuevo](docs/nuevo.png)| Formulario de alta vacío |
+| ![validacion](docs/validacion.png)| Formulario con errores de nombre vacío y salario negativo |
+| ![editar](docs/editar.png)| Formulario de edición con datos |
+| ![mensaje](docs/mensaje.png)| Listado con una alerta de éxito |
 
 El reporte de la actividad se ubicará en `docs/reporte.md`. Antes de redactarlo, confirmar con el equipo si el profesor solicita un formato específico (por ejemplo, portada, PDF o plantilla). Como mínimo, documentar la portada, introducción, marco de trabajo, arquitectura y responsabilidades de las clases, base de datos, recorrido de las operaciones con capturas, distribución del trabajo y conclusiones.
